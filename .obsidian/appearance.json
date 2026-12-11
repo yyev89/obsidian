@@ -5,5 +5,6 @@
   "interfaceFontFamily": "",
   "textFontFamily": "JetBrains Mono",
   "monospaceFontFamily": "JetBrains Mono",
-  "baseFontSize": 16
+  "baseFontSize": 16,
+  "showRibbon": true
 }
