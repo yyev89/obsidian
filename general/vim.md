@@ -1,5 +1,7 @@
 ### files and buffers:
 
+`:eX` open file explorer
+
 `:edit filname` or `:e` open an existing file
 
 `:w filename` save current file to filename
@@ -169,6 +171,10 @@
 `dip` delete inside paragraph
 
 `yip` copy inside paragraph
+
+`dit` delete inside a tag
+
+`cat` delete a tage and go to insert mode
 
 `di"` delete inside ""
 
